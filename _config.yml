@@ -1,28 +1,19 @@
 title: Kaitlin Glass | Portfolio
 description: Professional Portfolio Showcasing Mapping and Spatial Design
-url: "https://YOUR-USERNAME.github.io"
-remote_theme: pages-themes/minimal
+author: Kaitlin Glass
+url: "https://YOUR-USERNAME.github.io"   # replace YOUR-USERNAME with your GitHub username
+baseurl: ""                              # use "/repo-name" if your repo is NOT named YOUR-USERNAME.github.io
 
-# Enable GitHub Pages plugin
 plugins:
-  - jekyll-remote-theme
-  
+  - jekyll-seo-tag
 
-# Set navigation order
-nav_order: 1
-
-# Add your navigation structure (optional override)
+# Top navigation (shown on every page)
 nav:
-  - title: "Home"
+  - title: Home
     url: /
-  - title: "About"
-    url: /about
-  - title: "Projects"
-    url: /projects
-  - title: "Contact"
-    url: /contact
-
-# Optional extras
-color_scheme: light
-logo: /assets/logo.png
-search_enabled: true
+  - title: Projects
+    url: /projects/
+  - title: About
+    url: /about/
+  - title: Contact
+    url: /contact/
